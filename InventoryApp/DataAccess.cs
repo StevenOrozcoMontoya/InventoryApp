@@ -9,7 +9,6 @@ namespace InventoryApp
 {
     public static class DataAccess
     {
-        // 🔹 Aquí va tu connection string
         private static string connString = @"Server=DESKTOP-89VKBU8;Database=InventarioDB;Trusted_Connection=True;TrustServerCertificate=True;";
 
         public static List<Product> GetAll()

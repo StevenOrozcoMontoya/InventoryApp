@@ -12,7 +12,6 @@ namespace InventoryApp
         public Form1()
         {
             InitializeComponent();
-            // Suscribe eventos si no lo hiciste en el diseñador:
             this.Load += Form1_Load;
             dgvProducts.SelectionChanged += dgvProducts_SelectionChanged;
             btnNew.Click += btnNew_Click;
@@ -23,7 +22,6 @@ namespace InventoryApp
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            // Configura columnas si no las creaste en el diseñador:
             dgvProducts.AutoGenerateColumns = false;
             if (dgvProducts.Columns.Count == 0)
             {
@@ -35,7 +33,7 @@ namespace InventoryApp
                     HeaderText = "Precio",
                     DataPropertyName = "Price",
                     Width = 100,
-                    DefaultCellStyle = new DataGridViewCellStyle { Format = "C2" } // formato moneda según cultura
+                    DefaultCellStyle = new DataGridViewCellStyle { Format = "C2" } 
                 });
                 dgvProducts.Columns.Add(new DataGridViewTextBoxColumn { Name = "Category", HeaderText = "Categoría", DataPropertyName = "Category", Width = 150 });
             }
