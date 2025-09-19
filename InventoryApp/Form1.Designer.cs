@@ -40,6 +40,7 @@
             label3 = new Label();
             label2 = new Label();
             label1 = new Label();
+            Title = new Label();
             ((System.ComponentModel.ISupportInitialize)dgvProducts).BeginInit();
             groupBox1.SuspendLayout();
             SuspendLayout();
@@ -47,7 +48,7 @@
             // dgvProducts
             // 
             dgvProducts.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvProducts.Location = new Point(391, 33);
+            dgvProducts.Location = new Point(426, 84);
             dgvProducts.MultiSelect = false;
             dgvProducts.Name = "dgvProducts";
             dgvProducts.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
@@ -67,9 +68,9 @@
             groupBox1.Controls.Add(label3);
             groupBox1.Controls.Add(label2);
             groupBox1.Controls.Add(label1);
-            groupBox1.Location = new Point(26, 33);
+            groupBox1.Location = new Point(26, 75);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(359, 260);
+            groupBox1.Size = new Size(359, 285);
             groupBox1.TabIndex = 1;
             groupBox1.TabStop = false;
             groupBox1.Text = "Datos del producto";
@@ -162,11 +163,24 @@
             label1.TabIndex = 0;
             label1.Text = "Nombre";
             // 
+            // Title
+            // 
+            Title.AutoSize = true;
+            Title.Font = new Font("Verdana", 30F, FontStyle.Bold);
+            Title.ForeColor = Color.Green;
+            Title.Location = new Point(267, 24);
+            Title.Name = "Title";
+            Title.Size = new Size(415, 48);
+            Title.TabIndex = 2;
+            Title.Text = "Inventario Stiven";
+            Title.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(962, 600);
+            Controls.Add(Title);
             Controls.Add(groupBox1);
             Controls.Add(dgvProducts);
             Name = "Form1";
@@ -176,6 +190,7 @@
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -192,5 +207,6 @@
         private Button btnRefresh;
         private Button btnDelete;
         private Button btnSave;
+        private Label Title;
     }
 }
